@@ -1094,7 +1094,8 @@ body {
 html {
   width:100%;
   min-width:0;
-  background:#fff;
+  background:transparent !important;
+  color-scheme: light dark;
 }
 body {
   display:block;
@@ -1104,7 +1105,8 @@ body {
   margin:0;
   padding:12px 8px 10px;
   overflow-x:hidden;
-  background:#fff !important;
+  background:transparent !important;
+  background-color:transparent !important;
   color:#4e4028;
 }
 .widget-shell {
@@ -2418,4 +2420,15 @@ body {
   .flipper,
   .front-utility { transition: none !important; }
   .reel-rotor { transition: none !important; }
+}
+
+
+/* V26 — transparent embed canvas. The cassette itself keeps its V22 light/dark
+   palettes; only the page behind it is transparent so the host page shows through. */
+html,
+body,
+.widget-shell,
+.scene {
+  background: transparent !important;
+  background-color: transparent !important;
 }
